@@ -1,0 +1,35 @@
+{
+  "Version": 1,
+  "Hash": "Q/TDvT2unM62FK82TYHrnYaIffYWjobraJ3B6vbYReg=",
+  "Source": "Repositories",
+  "BasePath": "_content/Repositories",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [
+    {
+      "Identity": "D:\\GitHub\\UMT_SoftwareAnD\\Project\\Database\\BusinessObjects\\BusinessObjects.csproj",
+      "Version": 2,
+      "Source": "BusinessObjects",
+      "GetPublishAssetsTargets": "ComputeReferencedStaticWebAssetsPublishManifest;GetCurrentProjectPublishStaticWebAssetItems",
+      "AdditionalPublishProperties": "",
+      "AdditionalPublishPropertiesToRemove": "WebPublishProfileFile;TargetFramework",
+      "GetBuildAssetsTargets": "GetCurrentProjectBuildStaticWebAssetItems",
+      "AdditionalBuildProperties": "",
+      "AdditionalBuildPropertiesToRemove": "WebPublishProfileFile;TargetFramework"
+    },
+    {
+      "Identity": "D:\\GitHub\\UMT_SoftwareAnD\\Project\\Database\\DataAccessObjects\\DataAccessObjects.csproj",
+      "Version": 2,
+      "Source": "DataAccessObjects",
+      "GetPublishAssetsTargets": "ComputeReferencedStaticWebAssetsPublishManifest;GetCurrentProjectPublishStaticWebAssetItems",
+      "AdditionalPublishProperties": "",
+      "AdditionalPublishPropertiesToRemove": "WebPublishProfileFile;TargetFramework",
+      "GetBuildAssetsTargets": "GetCurrentProjectBuildStaticWebAssetItems",
+      "AdditionalBuildProperties": "",
+      "AdditionalBuildPropertiesToRemove": "WebPublishProfileFile;TargetFramework"
+    }
+  ],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

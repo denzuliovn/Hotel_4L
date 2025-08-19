@@ -1,0 +1,24 @@
+{
+  "Version": 1,
+  "Hash": "tQ0HbXRigupOw4dqNax0ClfCCkJDFpag1lWmuTCQAjo=",
+  "Source": "DataAccessObjects",
+  "BasePath": "_content/DataAccessObjects",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [
+    {
+      "Identity": "D:\\GitHub\\UMT_SoftwareAnD\\Project\\Database\\BusinessObjects\\BusinessObjects.csproj",
+      "Version": 2,
+      "Source": "BusinessObjects",
+      "GetPublishAssetsTargets": "ComputeReferencedStaticWebAssetsPublishManifest;GetCurrentProjectPublishStaticWebAssetItems",
+      "AdditionalPublishProperties": "",
+      "AdditionalPublishPropertiesToRemove": "WebPublishProfileFile;TargetFramework",
+      "GetBuildAssetsTargets": "GetCurrentProjectBuildStaticWebAssetItems",
+      "AdditionalBuildProperties": "",
+      "AdditionalBuildPropertiesToRemove": "WebPublishProfileFile;TargetFramework"
+    }
+  ],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
